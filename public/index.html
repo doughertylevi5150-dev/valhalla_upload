@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#102d2b" />
+  <meta name="description" content="Book convenient mobile windshield and auto glass repair with Hark." />
+  <title>Hark — Mobile Auto Glass Repair</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar wrap">
+    <a class="brand" href="#home" aria-label="Hark home"><span class="brand-icon">h</span><span>hark<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Main navigation"><a href="#services">Services</a><a href="#booking">Book a repair</a><a href="#appointments">My schedule</a></nav>
+    <a class="phone-link" href="tel:+18005550184">Call (800) 555-0184</a>
+  </header>
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> MOBILE AUTO GLASS, MADE EASY</p>
+        <h1>Clear view.<br /><span>Clear plan.</span></h1>
+        <p class="intro">Windshield trouble? Hark brings trusted glass repair to your driveway, office, or wherever your car is parked.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#booking">Schedule a repair <span aria-hidden="true">↗</span></a><span class="trust-note">Insured technicians · Convenient mobile service</span></div>
+        <div class="quick-facts"><div><strong>At your location</strong><span>Mobile service that comes to you</span></div><div><strong>Simple scheduling</strong><span>Choose a day and arrival window</span></div></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of mobile windshield service">
+        <div class="sun"></div><div class="art-label"><span class="live-dot"></span> YOUR GLASS, HANDLED</div>
+        <div class="road"></div><div class="van"><div class="van-window"></div><div class="van-logo">hark<span>.</span></div><div class="wheel wheel-one"></div><div class="wheel wheel-two"></div></div>
+        <div class="sparkle sparkle-one">✳</div><div class="sparkle sparkle-two">✳</div>
+        <div class="art-caption"><span>↗</span><div><strong>We come to you</strong><small>Home · Work · On the go</small></div></div>
+      </div>
+    </section>
+    <section id="services" class="services wrap">
+      <div class="section-heading"><div><p class="eyebrow">A LITTLE CRACK GOES A LONG WAY</p><h2>Let’s get that fixed.</h2></div><p>Tell us what happened. We’ll help you find the right service and appointment.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><span class="service-number">01</span><span class="service-icon">◌</span><h3>Chip repair</h3><p>Small chips and stone damage, assessed by a glass professional.</p><span class="price">From $89</span></article>
+        <article class="service-card featured"><span class="service-number">02</span><span class="service-icon">⌁</span><h3>Crack repair</h3><p>Help restore your windshield when damage is suitable for repair.</p><span class="price">From $179</span></article>
+        <article class="service-card"><span class="service-number">03</span><span class="service-icon">▱</span><h3>Glass replacement</h3><p>Windshield or side glass replacement at your chosen location.</p><span class="price">From $349</span></article>
+      </div>
+      <p class="disclaimer">Prices are starting estimates, not a final quote. Final service and pricing depend on vehicle, damage, parts, and technician inspection.</p>
+    </section>
+    <section id="booking" class="booking wrap">
+      <div class="booking-aside"><p class="eyebrow">BOOK IN A FEW STEPS</p><h2>Let’s find a time that works.</h2><p>Share a few details and pick an available arrival window. We’ll keep your appointment on this device.</p><div class="aside-note"><span>✦</span><p><strong>Safety first</strong><br />If the damage blocks your view or the glass is unsafe, avoid driving and contact a local professional for immediate help.</p></div></div>
+      <div class="form-card">
+        <div class="form-title"><div><span class="step-label">YOUR REPAIR DETAILS</span><h3>Request an appointment</h3></div><span class="step-count">01 <i>/ 01</i></span></div>
+        <form id="booking-form">
+          <div class="fields">
+            <label>Full name<input name="name" autocomplete="name" placeholder="e.g. Alex Morgan" required /></label>
+            <label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="(555) 123-4567" required /></label>
+            <label class="wide">Vehicle<input name="vehicle" placeholder="Year, make, and model" required /></label>
+            <label>Service needed<select name="service" id="service" required><option value="chip">Windshield chip repair</option><option value="crack" selected>Cracked windshield repair</option><option value="replacement">Windshield replacement</option><option value="side">Side or rear glass</option><option value="unsure">Not sure — please advise</option></select></label>
+            <label>Damage location<input name="damage" placeholder="e.g. passenger side" /></label>
+            <label>Appointment date<input name="date" id="date" type="date" required /></label>
+            <label>Arrival window<select name="time" id="time" required></select></label>
+            <label class="wide">Where should we meet you?<input name="address" autocomplete="street-address" placeholder="Street address, city, ZIP" required /></label>
+            <label class="wide">Anything else? <span class="optional">OPTIONAL</span><textarea name="notes" rows="3" placeholder="Gate code, parking details, or other helpful notes"></textarea></label>
+          </div>
+          <div class="estimate-row"><div><span class="estimate-label">STARTING ESTIMATE</span><strong id="estimate">$179</strong><small>Final price confirmed after review</small></div><button class="button button-dark" type="submit">Request appointment <span aria-hidden="true">↗</span></button></div>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    <section id="appointments" class="appointments wrap"><div class="section-heading"><div><p class="eyebrow">YOUR LOCAL SCHEDULE</p><h2>Upcoming appointments.</h2></div><button id="clear-appointments" class="text-button" type="button" hidden>Clear schedule</button></div><div id="appointment-list" class="appointment-list" aria-live="polite"></div><p class="local-note">Appointments are stored in this browser only. This demo does not transmit booking details to a repair provider.</p></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-icon">h</span><span>hark<span class="brand-dot">.</span></span></a><p>Good glass days start here.</p><span>© <span id="year"></span> Hark Auto Glass</span></div></footer>
+  <script src="/app.js" defer></script>
+</body>
+</html>

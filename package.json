@@ -1,0 +1,9 @@
+{
+  "name": "hark-auto-glass",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hark mobile auto glass repair scheduling app",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}
